@@ -12,9 +12,17 @@ A Windows toolkit for VRM / HIK FBX conversion, character inspection, materials,
 
 ## 下載 / Download
 
-**[下載 Windows x64 一般版 2.0.3 beta](https://github.com/hysaint3d/SaintMocap_VRM_Toolkit/releases/download/v2.0.3-beta/SaintMocap_VRM_Toolkit_2.0.3-beta_Windows_x64.zip)**
+**[下載 Windows x64 一般版 2.1.0 beta](https://github.com/hysaint3d/SaintMocap_VRM_Toolkit/releases/download/v2.1.0-beta/SaintMocap_VRM_Toolkit_2.1.0-beta_Windows_x64.zip)**
 
 [所有版本與更新說明 / Releases](https://github.com/hysaint3d/SaintMocap_VRM_Toolkit/releases)
+
+## 2.1.0 BETA：新增動作模式 / Motion Mode
+
+基於 Humanoid 重定向（Retarget）的動作格式快速轉換。可載入 FBX／VRMA 動作，接收並錄製 VMC 身體與表情串流，預覽後輸出 **CS BVH（3ds Max Biped）、VRMA、VMD、動畫 GLB 與 USD（USDZ／USDA）**。
+
+適合快速轉換與檢視；重定向品質仍取決於來源骨架、參考姿勢與角色比例。需要精細修正、接觸處理或正式製作，仍建議使用 MotionBuilder。
+
+Motion Mode provides quick Humanoid-based motion retargeting and format conversion. Load FBX / VRMA motion or receive and record VMC body and facial streams, then export CS BVH, VRMA, VMD, animated GLB or USD. For refined retargeting and production cleanup, use MotionBuilder.
 
 ## 開始使用 / Getting started
 
@@ -43,7 +51,7 @@ Extract the entire ZIP and run `SaintMocap_VRM_Toolkit.exe`. Keep the data folde
 Release 提供 `SHA256SUMS.txt`，可核對下載 ZIP 的 SHA-256。
 
 ```powershell
-Get-FileHash .\SaintMocap_VRM_Toolkit_2.0.3-beta_Windows_x64.zip -Algorithm SHA256
+Get-FileHash .\SaintMocap_VRM_Toolkit_2.1.0-beta_Windows_x64.zip -Algorithm SHA256
 ```
 
 ## 回報問題 / Feedback
