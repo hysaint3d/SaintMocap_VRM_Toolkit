@@ -12,7 +12,7 @@ A Windows toolkit for VRM / HIK FBX conversion, character inspection, materials,
 
 ## 下載 / Download
 
-**[下載 Windows x64 一般版 2.1.0 beta](https://github.com/hysaint3d/SaintMocap_VRM_Toolkit/releases/download/v2.1.0-beta/SaintMocap_VRM_Toolkit_2.1.0-beta_Windows_x64.zip)**
+**[下載 Windows x64 一般版 2.1.1](https://github.com/hysaint3d/SaintMocap_VRM_Toolkit/releases/download/v2.1.1/SaintMocap_VRM_Toolkit_2.1.1_Windows_x64.zip)**
 
 [所有版本與更新說明 / Releases](https://github.com/hysaint3d/SaintMocap_VRM_Toolkit/releases)
 
@@ -51,7 +51,7 @@ Extract the entire ZIP and run `SaintMocap_VRM_Toolkit.exe`. Keep the data folde
 Release 提供 `SHA256SUMS.txt`，可核對下載 ZIP 的 SHA-256。
 
 ```powershell
-Get-FileHash .\SaintMocap_VRM_Toolkit_2.1.0-beta_Windows_x64.zip -Algorithm SHA256
+Get-FileHash .\SaintMocap_VRM_Toolkit_2.1.1_Windows_x64.zip -Algorithm SHA256
 ```
 
 ## 回報問題 / Feedback
